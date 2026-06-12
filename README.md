@@ -41,7 +41,11 @@ Or run `/two-cents` without arguments to pick from the full list.
 
 Available modes: `roast`, `psychoanalyze`, `devil`, `eli5`, `paranoid`, `mentor`, `rubber-duck`, `random`.
 
-Once chosen, the mode stays active for the rest of the conversation.
+Once chosen, the mode stays active for the rest of the conversation. Had enough?
+
+```
+/two-cents off
+```
 
 ## License
 
